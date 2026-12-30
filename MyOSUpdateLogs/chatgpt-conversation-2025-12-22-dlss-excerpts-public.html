@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <title>DLSS挙動の不一致 | MyOSUpdateLogs</title>
+    <meta charset='utf-8'>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,maximum-scale=2">
+    
+    <link rel="canonical" href="https://mechamogera.github.io/MyOSUpdateLogs/chatgpt-conversation-2025-12-22-dlss-excerpts-public.html">
+    
+    <link rel="stylesheet" href="/MyOSUpdateLogs/assets/css/style.css?v=b9c20f2a5d8760c4">
+  </head>
+
+  <body>
+    <div id="header_wrap" class="outer">
+        <header class="inner">
+          <h1 id="project_title"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a></h1>
+          <h2 id="project_tagline"></h2>
+          <nav lang="ja"><a style="color: white; text-decoration: underline" href="/MyOSUpdateLogs/search.html">サイト内検索</a></nav>
+        </header>
+    </div>
+
+    <div id="main_content_wrap" class="outer">
+      <section id="main_content" class="inner">
+        <h1 id="dlss挙動の不一致">DLSS挙動の不一致</h1>
+
+<ul>
+  <li>会話作成（Created） 2025-12-22 14:44</li>
+  <li>最終更新（Updated） 2026-12-15 12:52</li>
+  <li>書き出し・登録日 2026-12-16</li>
+  <li>収録範囲　書き出し全46発言のうち14発言から抜粋。番号は先頭からの通し番号。</li>
+</ul>
+
+<blockquote>
+  <p><strong>公開向け編集注</strong> 時刻は書き出しの表示どおりで、タイムゾーン・個々の発言日時・会話終了日は不明。番号の飛びは発言の省略を示す。各発言は必要な部分を抜粋し、強調や改行を整理した。会話リンクは省略。AIの説明や提案の正しさは未検証。環境の識別情報、添付資料、業務ログを省略。発言40の設定は次のやり取りで撤回された。実行手順として扱わない。</p>
+</blockquote>
+
+<blockquote>
+  <p><strong>抜粋の範囲</strong> 設定の撤回と、別の原因候補が出た場面を選んだ。発言45は本人の記憶に基づく可能性で、この会話中に修正結果の報告はない。 発言内も部分引用とし、言い換えは［一般化］で示す。</p>
+</blockquote>
+
+<h2 id="発言1本人">発言1　本人</h2>
+
+<p>［一般化］VR描画で、ビルド環境によって残像がすぐ収まる場合と続く場合があります。</p>
+
+<h2 id="発言25本人">発言25　本人</h2>
+
+<p>r.SceneCapture.ForceDisableTemporalAAは存在しないのではないですか？
+検索しても出てこないですしハルシネーションではないですか？</p>
+
+<h2 id="発言26chatgpt">発言26　ChatGPT</h2>
+
+<p><code class="language-plaintext highlighter-rouge">r.SceneCapture.ForceDisableTemporalAA</code> という CVar は <strong>UE5.6 には存在しません</strong>。</p>
+
+<h2 id="発言27本人">発言27　本人</h2>
+
+<p>EditorのVR Preview時点でも同じ現象になっていることに気付きました。
+また、DLSSプラグインを削除してぼやけないマシンでVR Previewを実行するとやはり最初ぼやけてすぐぼやけが収まるようになっています</p>
+
+<h2 id="発言29本人">発言29　本人</h2>
+
+<p>ぼやけないマシンでSceneCapture2Dを持っているアクタをマップから削除してみたのですがまだVR Previewでぼやけています</p>
+
+<h2 id="発言30chatgpt">発言30　ChatGPT</h2>
+
+<p>かなり重要な観察結果がそろってきました。
+結論から言うと、<strong>原因は「DLSSそのもの」でも「DLL不足」でもなく、VR + Temporal系（TAA / DLSS / TSR）と SceneCapture / Spectator Screen の組み合わせによる “履歴（History）破壊・共有問題”</strong> である可能性が非常に高いです。</p>
+
+<h2 id="発言31本人">発言31　本人</h2>
+
+<p>ぼやけるマシンでSceneCapture2Dを持っているアクタをマップから削除してみたのですがまだVR Previewでぼやけています</p>
+
+<h2 id="発言35本人">発言35　本人</h2>
+
+<p>ぼやけないマシンはDLSSを削除してもぼやけなくなりますし、第三者視点カメラを削除しても挙動はかわりません</p>
+
+<h2 id="発言37本人">発言37　本人</h2>
+
+<p>FXAAを使ってみると確かにぶれないのですがぶれないマシンでもぶれるマシンでもAAのためか直線部分が見にくくなりまってしまいまうｓ</p>
+
+<h2 id="発言40chatgpt">発言40　ChatGPT</h2>
+
+<p>BeginPlay で一度だけ：</p>
+
+<div class="language-cpp highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">r</span><span class="p">.</span><span class="n">ViewStateHistory</span><span class="o">=</span><span class="mi">0</span>
+</code></pre></div></div>
+
+<h2 id="発言41本人">発言41　本人</h2>
+
+<p>r.ViewStateHistoryは検索にも出てきませんし、コンソールに入力しても出てきません。ハルシネーションではないですか</p>
+
+<h2 id="発言42chatgpt">発言42　ChatGPT</h2>
+
+<p>ご指摘ありがとうございます。
+まず <strong>誤りの訂正</strong> から入ります。</p>
+
+<ul>
+  <li><strong>r.SceneCapture.ForceDisableTemporalAA</strong></li>
+  <li><strong>r.ViewStateHistory</strong></li>
+</ul>
+
+<p>この2つは <strong>UE5.6 には存在しません</strong>。</p>
+
+<h2 id="発言45本人">発言45　本人</h2>
+
+<p>［一般化］フォーラムに載っていた修正を、一方の環境には入れていたかもしれません。</p>
+
+<h2 id="発言46chatgpt">発言46　ChatGPT</h2>
+
+<p>［一般化］その修正と今回のぼやけ・残像との関連性は非常に高いと考えます。</p>
+
+<p>関連する考察　<a href="/MyOSUpdateLogs/insight-2026-12-16-checking-ai-suggestions.html">AIの提案をどこまで確かめられたか</a></p>
+
+      </section>
+    </div>
+
+    <div id="footer_wrap" class="outer">
+      <footer class="inner">
+        <p class="copyright"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a> maintained by <a href="https://github.com/mechamogera">mechamogera</a></p>
+        <p>Published with <a href="https://pages.github.com">GitHub Pages</a></p>
+      </footer>
+    </div>
+
+    <script>
+      window.addEventListener('DOMContentLoaded', (event) => {
+        // ページ内の太字 (strongタグ) をすべて探す
+        const strongTags = document.querySelectorAll('strong');
+        strongTags.forEach(tag => {
+          // テキストが「You:」で始まっている場合に赤色にする
+          if (tag.innerText.trim() === 'You:') {
+            tag.style.color = '#ff4c4c'; // スレートテーマに合う少し明るめの赤
+
+            // 2. 「You:」が入っている親要素（段落 p）を探す
+            const parentP = tag.closest('p');
+            if (parentP) {
+              // --- デザインの設定 ---
+              parentP.style.backgroundColor = '#f9f9f9'; // 薄いグレーの背景
+              parentP.style.padding = '12px 15px';       // 内側に余白を作る
+              parentP.style.borderRadius = '8px';       // 角を丸くする
+              parentP.style.borderLeft = '5px solid #ff4c4c'; // 左端に赤いアクセント線
+              parentP.style.margin = '1.5em 0';         // 前後の間隔を調整
+              parentP.style.lineHeight = '1.6';         // 行間を少し広くして読みやすく
+              // --------------------
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <title>Jenkins シェーダーコンパイル遅延 | MyOSUpdateLogs</title>
+    <meta charset='utf-8'>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,maximum-scale=2">
+    
+    <link rel="canonical" href="https://mechamogera.github.io/MyOSUpdateLogs/chatgpt-conversation-2025-12-05-jenkins-excerpts-public.html">
+    
+    <link rel="stylesheet" href="/MyOSUpdateLogs/assets/css/style.css?v=b9c20f2a5d8760c4">
+  </head>
+
+  <body>
+    <div id="header_wrap" class="outer">
+        <header class="inner">
+          <h1 id="project_title"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a></h1>
+          <h2 id="project_tagline"></h2>
+          <nav lang="ja"><a style="color: white; text-decoration: underline" href="/MyOSUpdateLogs/search.html">サイト内検索</a></nav>
+        </header>
+    </div>
+
+    <div id="main_content_wrap" class="outer">
+      <section id="main_content" class="inner">
+        <h1 id="jenkins-シェーダーコンパイル遅延">Jenkins シェーダーコンパイル遅延</h1>
+
+<ul>
+  <li>会話作成（Created） 2025-12-05 07:41</li>
+  <li>最終更新（Updated） 2026-12-14 19:37</li>
+  <li>書き出し・登録日 2026-12-16</li>
+  <li>収録範囲　書き出し全53発言のうち12発言から抜粋。番号は先頭からの通し番号。</li>
+</ul>
+
+<blockquote>
+  <p><strong>公開向け編集注</strong> 時刻は書き出しの表示どおりで、タイムゾーン・個々の発言日時・会話終了日は不明。番号の飛びは発言の省略を示す。各発言は必要な部分を抜粋し、強調や改行を整理した。会話リンクは省略。AIの説明や提案の正しさは未検証。業務ログ、構成、アカウント、パス、操作手順を省略。発言9は保存先と経過時間を一般化した。途中からビルドの前段で生じた別のエラーを扱う。発言36の削除対象は作業領域。発言31・32は本人の連続投稿。</p>
+</blockquote>
+
+<blockquote>
+  <p><strong>抜粋の範囲</strong> 当初の遅延と、その後のソース取得失敗を区別できる箇所を選んだ。途中のサービス設定変更や個別のエラー対応は省略。発言51はAIによる原因の推定。 発言内も部分引用とし、言い換えは［一般化］で示す。</p>
+</blockquote>
+
+<h2 id="発言1本人">発言1　本人</h2>
+
+<p>［一般化］Jenkinsでビルドを始めて何日もシェーダーコンパイルが終わりません。原因は何が考えられますか？</p>
+
+<h2 id="発言7本人">発言7　本人</h2>
+
+<p>環境変数の設定名はUE-SharedDataCachePathでなくていいですか？</p>
+
+<h2 id="発言8chatgpt">発言8　ChatGPT</h2>
+
+<p>結論から言うと <strong>UE5.6 の場合は <code class="language-plaintext highlighter-rouge">UE-SharedDataCachePath</code> を使うのが “正式で最も確実”</strong> です。</p>
+
+<h2 id="発言9本人">発言9　本人</h2>
+
+<p>［一般化］DDCの保存先を指定してビルドしたのですが、数日たっても完了していません。</p>
+
+<h2 id="発言10chatgpt">発言10　ChatGPT</h2>
+
+<p>［一般化］DDCの場所よりも、Jenkinsの実行環境が原因である可能性が極めて高いです。</p>
+
+<h2 id="発言21本人">発言21　本人</h2>
+
+<p>［一般化］ビルドを試すと、ソース取得の段階でエラーになりました。</p>
+
+<h2 id="発言29本人">発言29　本人</h2>
+
+<p>権限付与してもまだ同じエラーがで続けています</p>
+
+<h2 id="発言36本人">発言36　本人</h2>
+
+<p>削除後にビルドしてみましたがエラーの内容は変わりませんでした</p>
+
+<h2 id="発言50本人">発言50　本人</h2>
+
+<p>［一般化］リモートからの取得に失敗し、ビルドが終了しました。</p>
+
+<h2 id="発言51chatgpt">発言51　ChatGPT</h2>
+
+<p>［一般化］ソース取得中のタイムアウトが原因です。</p>
+
+<h2 id="発言52本人">発言52　本人</h2>
+
+<p>jenkinsのLightweight checkout はチェックを外したままの方がいいでしょうか？それとももとに戻したらいいでしょうか？</p>
+
+<h2 id="発言53chatgpt">発言53　ChatGPT</h2>
+
+<p>結論から言うと、<strong>今のあなたの環境では「Lightweight checkout は外したまま」の方が確実に正しいです。</strong></p>
+
+<p>関連する考察　<a href="/MyOSUpdateLogs/insight-2026-12-16-checking-ai-suggestions.html">AIの提案をどこまで確かめられたか</a></p>
+
+      </section>
+    </div>
+
+    <div id="footer_wrap" class="outer">
+      <footer class="inner">
+        <p class="copyright"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a> maintained by <a href="https://github.com/mechamogera">mechamogera</a></p>
+        <p>Published with <a href="https://pages.github.com">GitHub Pages</a></p>
+      </footer>
+    </div>
+
+    <script>
+      window.addEventListener('DOMContentLoaded', (event) => {
+        // ページ内の太字 (strongタグ) をすべて探す
+        const strongTags = document.querySelectorAll('strong');
+        strongTags.forEach(tag => {
+          // テキストが「You:」で始まっている場合に赤色にする
+          if (tag.innerText.trim() === 'You:') {
+            tag.style.color = '#ff4c4c'; // スレートテーマに合う少し明るめの赤
+
+            // 2. 「You:」が入っている親要素（段落 p）を探す
+            const parentP = tag.closest('p');
+            if (parentP) {
+              // --- デザインの設定 ---
+              parentP.style.backgroundColor = '#f9f9f9'; // 薄いグレーの背景
+              parentP.style.padding = '12px 15px';       // 内側に余白を作る
+              parentP.style.borderRadius = '8px';       // 角を丸くする
+              parentP.style.borderLeft = '5px solid #ff4c4c'; // 左端に赤いアクセント線
+              parentP.style.margin = '1.5em 0';         // 前後の間隔を調整
+              parentP.style.lineHeight = '1.6';         // 行間を少し広くして読みやすく
+              // --------------------
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

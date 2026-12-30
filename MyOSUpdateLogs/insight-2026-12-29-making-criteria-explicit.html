@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <title>Insight：どちらの手順でも同じ結果になるとき、何を基準に選んでいるか | MyOSUpdateLogs</title>
+    <meta charset='utf-8'>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,maximum-scale=2">
+    
+    <link rel="canonical" href="https://mechamogera.github.io/MyOSUpdateLogs/insight-2026-12-29-making-criteria-explicit.html">
+    
+    <link rel="stylesheet" href="/MyOSUpdateLogs/assets/css/style.css?v=b9c20f2a5d8760c4">
+  </head>
+
+  <body>
+    <div id="header_wrap" class="outer">
+        <header class="inner">
+          <h1 id="project_title"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a></h1>
+          <h2 id="project_tagline"></h2>
+          <nav lang="ja"><a style="color: white; text-decoration: underline" href="/MyOSUpdateLogs/search.html">サイト内検索</a></nav>
+        </header>
+    </div>
+
+    <div id="main_content_wrap" class="outer">
+      <section id="main_content" class="inner">
+        <h1 id="どちらの手順でも同じ結果になるとき何を基準に選んでいるか">どちらの手順でも同じ結果になるとき、何を基準に選んでいるか</h1>
+
+<p><a href="/MyOSUpdateLogs/">トップ</a> ／ 2026-12-29　参照資料は本人が2026-12-28に公開した<a href="/MyOSUpdateLogs/external-sources.html">Qiita記事3本</a>。公開日は作業日を示さない。</p>
+
+<p>GitHubにスキルが七つある。うち一つは配布作業に使う。残りの六つをChatGPTに配るなら、「配布用の一つを除く」と「配りたい六つを指定する」のどちらでも、今日は同じものが届く。</p>
+
+<p><strong>八つ目に試作品を加えたら、それも配るのか。</strong> ここで初めて、二つの手順が違う結果を返す。</p>
+
+<h2 id="八つ目を想像すると何が決まるか">八つ目を想像すると、何が決まるか</h2>
+
+<p><a href="https://qiita.com/mechamogera/items/b5d0d2b1a0cfea700dcf">配布作業をスキルにした記事</a>で、本人は配布する六つを列挙した。<a href="https://qiita.com/mechamogera/items/7ea95a67b864f92534e7">五原則の記事</a>では、その選択を八つ目の試作品を例に説明している。GitHubで公開すると決めても、ChatGPTに配るかは別に決めたい。列挙する方法なら、次に何かを公開しても、配布先に加えるまでにもう一度判断できる。</p>
+
+<p>二つの記事に出てくる六つのスキル、23ファイルの照合は同じ一回の確認だ。新しい配布用スキルで確かめたのは、差分がなく更新が不要だったところまで。八つ目は仮定であり、新しいスキルを使って実際に差分を配った結果はまだない。</p>
+
+<h2 id="復元できたのになぜ本体も残したか">復元できたのに、なぜ本体も残したか</h2>
+
+<p><a href="https://qiita.com/mechamogera/items/a9af8ba698b9b3ce54be">Codexのスキル管理の記事</a>では、ロックファイルだけを使って、空のプロジェクトに旧版を復元できた。それでも本人は、チームのGitにスキル本体も含めた。各自が復元のための環境を用意する負担に加え、ロックファイルの差分を見ても、チェックリストから何が消えたかを読み取りにくかったためだ。</p>
+
+<p>ここで二案の違いが出るのは、次の改訂をレビューする場面だ。同じ版を手元に用意できても、手順から一項目が消えたことに、レビューする人が普段の画面で気づけるかは違う。</p>
+
+<p>配布の例では、次に何を加えるかを本人が選べるようにした。固定版の例では、何を削ったかを他の人も確認できるようにした。<strong>次の変更で、誰が何を判断できるようにしておくか</strong>という問いで、二つの選択を説明できる。これは記事を比較して得た解釈で、本人があらかじめ共通の方針を掲げていたかは分からない。</p>
+
+<h2 id="五原則に当てはまらなかった対話は同じように説明できるか">五原則に当てはまらなかった対話は、同じように説明できるか</h2>
+
+<p><a href="https://qiita.com/mechamogera/items/7ea95a67b864f92534e7">五原則の記事の後半</a>で、本人の関心は、原則がどれだけ現れたかから、原則を確認できなかった対話で自分が何を得ようとしていたかへ移った。<a href="/MyOSUpdateLogs/insight-2026-12-25-ai-collaboration-modes.html">既存の横断分析</a>でAIが公開記録76件を再判定した後も、19件には該当する原則を見いだせなかった。記事はその分析を後から振り返っている。</p>
+
+<p>例えば、本人が何を確かめたいかを言い直したところで記録が終わる。そこから先の検証は読めない。それでも、問いを具体的にすることがその時の目的なら、すでに得たものがあるかもしれない。19件すべての目的や成果を本人が確認したわけではない。</p>
+
+<p>この例では、配布や版管理のように次の手順を選んでいない。むしろ、原則を数えるだけでは答えられない問いが生まれた。三例をすべて「前から持っていた判断基準を発見した」とまとめると、この違いが消える。</p>
+
+<h2 id="暗黙の判断を見つけたのかその場で決めたのか">暗黙の判断を見つけたのか、その場で決めたのか</h2>
+
+<p><a href="/MyOSUpdateLogs/insight-2026-12-25-writing-and-review.html">執筆とレビューの考察</a>では、記事を書くうちに実装や手順を見直した過程を追った。今回は、見直す理由をどんな場面で言葉にできたかに注目した。</p>
+
+<p>仮説は、<strong>今は同じ結果になる二案について、次に結果が分かれる具体例を考えると、本人は何を大事にして選ぶのかを説明しやすくなる</strong>というものだ。<a href="/MyOSUpdateLogs/insight-2026-12-28-revisiting-ai-suggestions.html">「相互性」を選び直した対話</a>でも、候補の言葉を比べる手掛かりは、直前に自分とAIがどう話を進めたかだった。比較に使える場面は、将来の想定にも、すでに経験した出来事にもある。</p>
+
+<p>ただし、八つ目を考えて初めて配布方針を決めた可能性も、先に決めた方針を記事で説明するために八つ目を例にした可能性もある。公開記事の説明順から、判断が生まれた順序までは確定できない。</p>
+
+<h2 id="次に確かめることとupdate状況">次に確かめることとUpdate状況</h2>
+
+<p>次に二案で迷ったとき、例を考える前に選びたい案と理由がすでに言えるか、会話に残っていれば見返す。例を出した後も選択は同じで理由だけが具体的になれば、暗黙の判断を言葉にした可能性がある。選ぶ案まで変われば、例を通じて方針を作り直した可能性がある。最初から同じ理由を説明できていれば、その例は説明を助けただけかもしれない。</p>
+
+<p>スキルの配置と配布対象については、本人が採用した方法を記事に記している。今回の仮説をもとに、二案の結果が分かれる例を考える手順を本人が試し、継続して採用した記録はない。個人OSのUpdateは保留とする。</p>
+
+      </section>
+    </div>
+
+    <div id="footer_wrap" class="outer">
+      <footer class="inner">
+        <p class="copyright"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a> maintained by <a href="https://github.com/mechamogera">mechamogera</a></p>
+        <p>Published with <a href="https://pages.github.com">GitHub Pages</a></p>
+      </footer>
+    </div>
+
+    <script>
+      window.addEventListener('DOMContentLoaded', (event) => {
+        // ページ内の太字 (strongタグ) をすべて探す
+        const strongTags = document.querySelectorAll('strong');
+        strongTags.forEach(tag => {
+          // テキストが「You:」で始まっている場合に赤色にする
+          if (tag.innerText.trim() === 'You:') {
+            tag.style.color = '#ff4c4c'; // スレートテーマに合う少し明るめの赤
+
+            // 2. 「You:」が入っている親要素（段落 p）を探す
+            const parentP = tag.closest('p');
+            if (parentP) {
+              // --- デザインの設定 ---
+              parentP.style.backgroundColor = '#f9f9f9'; // 薄いグレーの背景
+              parentP.style.padding = '12px 15px';       // 内側に余白を作る
+              parentP.style.borderRadius = '8px';       // 角を丸くする
+              parentP.style.borderLeft = '5px solid #ff4c4c'; // 左端に赤いアクセント線
+              parentP.style.margin = '1.5em 0';         // 前後の間隔を調整
+              parentP.style.lineHeight = '1.6';         // 行間を少し広くして読みやすく
+              // --------------------
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <title>サイト内検索 | MyOSUpdateLogs</title>
+    <meta charset='utf-8'>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,maximum-scale=2">
+    
+    <link rel="canonical" href="https://mechamogera.github.io/MyOSUpdateLogs/search.html">
+    
+    <link rel="stylesheet" href="/MyOSUpdateLogs/assets/css/style.css?v=b9c20f2a5d8760c4">
+  </head>
+
+  <body>
+    <div id="header_wrap" class="outer">
+        <header class="inner">
+          <h1 id="project_title"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a></h1>
+          <h2 id="project_tagline"></h2>
+          <nav lang="ja"><a style="color: white; text-decoration: underline" href="/MyOSUpdateLogs/search.html">サイト内検索</a></nav>
+        </header>
+    </div>
+
+    <div id="main_content_wrap" class="outer">
+      <section id="main_content" class="inner">
+        <div id="search" lang="ja" data-index="/MyOSUpdateLogs/search.json">
+  <h1>サイト内検索</h1>
+  <p id="hint">タイトルと本文を検索します。空白で区切ると、すべての語を含む記事に絞り込めます。Icebox の記事も対象です。</p>
+  <label for="query">キーワード</label>
+  <input id="query" type="search" placeholder="例　対話 違和感" aria-describedby="hint" autocomplete="off" spellcheck="false" maxlength="160" />
+  <label for="kind">記事の種別</label>
+  <select id="kind">
+    <option value="">すべて</option>
+    <option>Raw</option>
+    <option>Insight</option>
+    <option>Update</option>
+    <option>理論</option>
+  </select>
+  <p id="status" role="status">検索データを読み込んでいます…</p>
+  <button id="retry" hidden="">再読み込み</button>
+  <div id="results"></div>
+  <noscript>検索には JavaScript を有効にしてください。</noscript>
+</div>
+<style>
+  #search { overflow-wrap: anywhere; }
+  #search input, #search select, #search button {
+    box-sizing: border-box; font: inherit; min-height: 44px; padding: 8px;
+    background: white; color: #24292f; border: 1px solid #687584; border-radius: 5px;
+  }
+  #search input { display: block; width: 100%; margin: 4px 0 14px; }
+  #search select { margin-left: 8px; }
+  #search article { border-top: 1px solid #c5cbd2; padding: 16px 0; }
+  #search h2 { font-size: 1.2em; background: none; margin: 4px 0; padding: 0; }
+  #search article p { margin: 6px 0; }
+  #search mark { background: #ffe790; color: #231c00; }
+</style>
+
+<script defer="" src="/MyOSUpdateLogs/assets/js/search.js"></script>
+
+
+      </section>
+    </div>
+
+    <div id="footer_wrap" class="outer">
+      <footer class="inner">
+        <p class="copyright"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a> maintained by <a href="https://github.com/mechamogera">mechamogera</a></p>
+        <p>Published with <a href="https://pages.github.com">GitHub Pages</a></p>
+      </footer>
+    </div>
+
+    <script>
+      window.addEventListener('DOMContentLoaded', (event) => {
+        // ページ内の太字 (strongタグ) をすべて探す
+        const strongTags = document.querySelectorAll('strong');
+        strongTags.forEach(tag => {
+          // テキストが「You:」で始まっている場合に赤色にする
+          if (tag.innerText.trim() === 'You:') {
+            tag.style.color = '#ff4c4c'; // スレートテーマに合う少し明るめの赤
+
+            // 2. 「You:」が入っている親要素（段落 p）を探す
+            const parentP = tag.closest('p');
+            if (parentP) {
+              // --- デザインの設定 ---
+              parentP.style.backgroundColor = '#f9f9f9'; // 薄いグレーの背景
+              parentP.style.padding = '12px 15px';       // 内側に余白を作る
+              parentP.style.borderRadius = '8px';       // 角を丸くする
+              parentP.style.borderLeft = '5px solid #ff4c4c'; // 左端に赤いアクセント線
+              parentP.style.margin = '1.5em 0';         // 前後の間隔を調整
+              parentP.style.lineHeight = '1.6';         // 行間を少し広くして読みやすく
+              // --------------------
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

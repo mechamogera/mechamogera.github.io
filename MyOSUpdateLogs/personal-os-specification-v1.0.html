@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <title>■ 個人OS仕様書 v1.0 | MyOSUpdateLogs</title>
+    <meta charset='utf-8'>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,maximum-scale=2">
+    
+    <link rel="canonical" href="https://mechamogera.github.io/MyOSUpdateLogs/personal-os-specification-v1.0.html">
+    
+    <link rel="stylesheet" href="/MyOSUpdateLogs/assets/css/style.css?v=b9c20f2a5d8760c4">
+  </head>
+
+  <body>
+    <div id="header_wrap" class="outer">
+        <header class="inner">
+          <h1 id="project_title"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a></h1>
+          <h2 id="project_tagline"></h2>
+          <nav lang="ja"><a style="color: white; text-decoration: underline" href="/MyOSUpdateLogs/search.html">サイト内検索</a></nav>
+        </header>
+    </div>
+
+    <div id="main_content_wrap" class="outer">
+      <section id="main_content" class="inner">
+        <h1 id="-個人os仕様書-v10">■ 個人OS仕様書 v1.0</h1>
+
+<hr />
+
+<h1 id="-1-概要overview">■ 1. 概要（Overview）</h1>
+
+<p>👉
+<strong>本OSは、レイヤーに基づいて世界を解釈し、迷いなく行動を選択するための内部システムである</strong></p>
+
+<hr />
+
+<hr />
+
+<h1 id="-2-中核原則core-principle">■ 2. 中核原則（Core Principle）</h1>
+
+<hr />
+
+<p>👉
+<strong>すべての問題はレイヤーのズレであり、
+すべての解決はレイヤーの再定義である</strong></p>
+
+<hr />
+
+<hr />
+
+<h1 id="-3-システム構造architecture">■ 3. システム構造（Architecture）</h1>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>環境（入力）
+↓
+ありよう認識（状態＋行動）
+↓
+レイヤー候補
+↓
+メタレイヤー（選択）
+↓
+コアレイヤー（衝動）
+↓
+行動（出力）
+</code></pre></div></div>
+
+<hr />
+
+<hr />
+
+<h1 id="-4-構成要素components">■ 4. 構成要素（Components）</h1>
+
+<hr />
+
+<h2 id="-41-ありよう認識">■ 4.1 ありよう認識</h2>
+
+<p>👉
+<strong>ありよう = 姿形（状態）＋行動（振る舞い）</strong></p>
+
+<hr />
+
+<p>👉
+世界は「ありよう」として認識される</p>
+
+<hr />
+
+<hr />
+
+<h2 id="-42-レイヤー">■ 4.2 レイヤー</h2>
+
+<p>👉
+<strong>レイヤー = 状態 + ルール + 関係</strong></p>
+
+<hr />
+
+<p>例：</p>
+
+<ul>
+  <li>感情レイヤー</li>
+  <li>関係レイヤー</li>
+  <li>社会レイヤー</li>
+  <li>身体レイヤー</li>
+</ul>
+
+<hr />
+
+<hr />
+
+<h2 id="-43-メタレイヤー選択機構">■ 4.3 メタレイヤー（選択機構）</h2>
+
+<p>👉
+<strong>どのレイヤーで動くかを決める</strong></p>
+
+<hr />
+
+<h3 id="-選択基準">■ 選択基準</h3>
+
+<p>👉
+<strong>「好き（内部一致）」を優先する</strong></p>
+
+<hr />
+
+<hr />
+
+<h2 id="-44-コアレイヤー最深部">■ 4.4 コアレイヤー（最深部）</h2>
+
+<p>👉
+<strong>せずにはいられないこと（不可避な衝動）</strong></p>
+
+<hr />
+
+<h3 id="-あなたのコア">■ あなたのコア</h3>
+
+<p>👉
+<strong>自己を観測し、更新し続けること</strong></p>
+
+<hr />
+
+<hr />
+
+<h2 id="-45-行動エンジン">■ 4.5 行動エンジン</h2>
+
+<p>👉
+<strong>選択されたレイヤー＋コアに基づいて行動を生成</strong></p>
+
+<hr />
+
+<hr />
+
+<h1 id="-5-動作ロジックoperational-logic">■ 5. 動作ロジック（Operational Logic）</h1>
+
+<hr />
+
+<h2 id="-基本フロー">■ 基本フロー</h2>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>1. ありようを見る
+2. レイヤーを特定する
+3. ズレを見つける
+4. レイヤーを変える
+5. 行動する
+</code></pre></div></div>
+
+<hr />
+
+<hr />
+
+<h2 id="-最重要ルール">■ 最重要ルール</h2>
+
+<p>👉
+<strong>問題を直接解かない
+→ レイヤーを変える</strong></p>
+
+<hr />
+
+<hr />
+
+<h1 id="-6-感情処理emotion-handling">■ 6. 感情処理（Emotion Handling）</h1>
+
+<hr />
+
+<h2 id="-定義">■ 定義</h2>
+
+<ul>
+  <li>ムッ → レイヤー不一致の検知信号</li>
+  <li>怒り → レイヤー固定状態</li>
+</ul>
+
+<hr />
+
+<h2 id="-処理フロー">■ 処理フロー</h2>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>検知 → 受容 → 排出 → 接地 → 行動 → 構造
+</code></pre></div></div>
+
+<hr />
+
+<p>👉
+<strong>1段ずつレイヤーを上げる</strong></p>
+
+<hr />
+
+<hr />
+
+<h1 id="-7-関係プロトコルrelationship">■ 7. 関係プロトコル（Relationship）</h1>
+
+<hr />
+
+<h2 id="-基本構造">■ 基本構造</h2>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>共有 → 関係 → 親密
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="-トリガー">■ トリガー</h2>
+
+<p>👉</p>
+
+<ul>
+  <li>おしゃべり</li>
+  <li>「そうそう」（同意）</li>
+</ul>
+
+<hr />
+
+<h2 id="-ルール">■ ルール</h2>
+
+<p>👉
+<strong>必ず1段ずつ上げる</strong></p>
+
+<hr />
+
+<hr />
+
+<h1 id="-8-習慣システムhabit">■ 8. 習慣システム（Habit）</h1>
+
+<hr />
+
+<h2 id="-実行条件">■ 実行条件</h2>
+
+<p>👉
+トリガーが来たときだけ動く</p>
+
+<hr />
+
+<h2 id="-トリガー-1">■ トリガー</h2>
+
+<ul>
+  <li>会話が始まる</li>
+  <li>同意が出る</li>
+</ul>
+
+<hr />
+
+<h2 id="-行動">■ 行動</h2>
+
+<p>👉
+<strong>一言だけ +1する</strong></p>
+
+<hr />
+
+<hr />
+
+<h1 id="-9-強みstrengths">■ 9. 強み（Strengths）</h1>
+
+<hr />
+
+<p>👉</p>
+
+<ul>
+  <li>行動に迷いがない</li>
+  <li>状況適応力が高い</li>
+  <li>構造理解が強い</li>
+  <li>自己修正できる</li>
+</ul>
+
+<hr />
+
+<hr />
+
+<h1 id="-10-リスクrisks">■ 10. リスク（Risks）</h1>
+
+<hr />
+
+<p>👉</p>
+
+<ul>
+  <li>内側に寄りすぎる</li>
+  <li>考えすぎる</li>
+  <li>外との接続が弱くなる</li>
+</ul>
+
+<hr />
+
+<hr />
+
+<h1 id="-11-安定化stabilization">■ 11. 安定化（Stabilization）</h1>
+
+<hr />
+
+<p>👉
+<strong>定期的にメタレイヤーに戻る</strong></p>
+
+<hr />
+
+<p>👉
+バランスを取る：</p>
+
+<ul>
+  <li>適応</li>
+  <li>主体</li>
+</ul>
+
+<hr />
+
+<hr />
+
+<h1 id="-12-成功指標success-metric">■ 12. 成功指標（Success Metric）</h1>
+
+<hr />
+
+<p>👉
+<strong>行動に迷いがなくなること</strong></p>
+
+<hr />
+
+<hr />
+
+<h2 id="-具体">■ 具体</h2>
+
+<ul>
+  <li>判断が速い</li>
+  <li>ストレスが少ない</li>
+  <li>一貫している</li>
+</ul>
+
+<hr />
+
+<hr />
+
+<h1 id="-13-最終定義final-definition">■ 13. 最終定義（Final Definition）</h1>
+
+<hr />
+
+<p>👉
+<strong>本OSは、世界をレイヤーとして解釈し、
+メタレイヤーで選択し、
+コアによって駆動される意思決定システムである</strong></p>
+
+<hr />
+
+<hr />
+
+<h1 id="-最強の一文">■ 最強の一文</h1>
+
+<hr />
+
+<p>👉
+<strong>「人は世界を見ているのではなく、自分のOSを通して解釈している」</strong></p>
+
+<hr />
+
+
+      </section>
+    </div>
+
+    <div id="footer_wrap" class="outer">
+      <footer class="inner">
+        <p class="copyright"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a> maintained by <a href="https://github.com/mechamogera">mechamogera</a></p>
+        <p>Published with <a href="https://pages.github.com">GitHub Pages</a></p>
+      </footer>
+    </div>
+
+    <script>
+      window.addEventListener('DOMContentLoaded', (event) => {
+        // ページ内の太字 (strongタグ) をすべて探す
+        const strongTags = document.querySelectorAll('strong');
+        strongTags.forEach(tag => {
+          // テキストが「You:」で始まっている場合に赤色にする
+          if (tag.innerText.trim() === 'You:') {
+            tag.style.color = '#ff4c4c'; // スレートテーマに合う少し明るめの赤
+
+            // 2. 「You:」が入っている親要素（段落 p）を探す
+            const parentP = tag.closest('p');
+            if (parentP) {
+              // --- デザインの設定 ---
+              parentP.style.backgroundColor = '#f9f9f9'; // 薄いグレーの背景
+              parentP.style.padding = '12px 15px';       // 内側に余白を作る
+              parentP.style.borderRadius = '8px';       // 角を丸くする
+              parentP.style.borderLeft = '5px solid #ff4c4c'; // 左端に赤いアクセント線
+              parentP.style.margin = '1.5em 0';         // 前後の間隔を調整
+              parentP.style.lineHeight = '1.6';         // 行間を少し広くして読みやすく
+              // --------------------
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

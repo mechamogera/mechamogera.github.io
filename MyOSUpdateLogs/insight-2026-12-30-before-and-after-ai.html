@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <title>Insight：AIは私を変えたのか、それとも私らしさを増幅したのか | MyOSUpdateLogs</title>
+    <meta charset='utf-8'>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,maximum-scale=2">
+    
+    <link rel="canonical" href="https://mechamogera.github.io/MyOSUpdateLogs/insight-2026-12-30-before-and-after-ai.html">
+    
+    <link rel="stylesheet" href="/MyOSUpdateLogs/assets/css/style.css?v=b9c20f2a5d8760c4">
+  </head>
+
+  <body>
+    <div id="header_wrap" class="outer">
+        <header class="inner">
+          <h1 id="project_title"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a></h1>
+          <h2 id="project_tagline"></h2>
+          <nav lang="ja"><a style="color: white; text-decoration: underline" href="/MyOSUpdateLogs/search.html">サイト内検索</a></nav>
+        </header>
+    </div>
+
+    <div id="main_content_wrap" class="outer">
+      <section id="main_content" class="inner">
+        <h1 id="aiは私を変えたのかそれとも私らしさを増幅したのか">AIは私を変えたのか、それとも私らしさを増幅したのか</h1>
+
+<p><a href="/MyOSUpdateLogs/">トップ</a> ／ 2026-12-30　<a href="/MyOSUpdateLogs/external-sources.html">外部公開資料の一覧</a></p>
+
+<p>以前の自分なら、サービスを選んでから実装に進んだはずだ。今回はAIと一緒に、選ぶ段階で試作までできた。</p>
+
+<p><a href="https://qiita.com/mechamogera/items/c0f241f2ac729e09852b">通信サービス選定の振り返り</a>で、本人は当初そう考えていた。ところが、話しているうちに、前回も候補を一つ組み込んで動かしたことを思い出した。当時の記録を探し直すと、動作上の問題を報告した跡もあった。最終的にその候補を外した理由までは確認できなかった。</p>
+
+<p><strong>過去の自分が何をしていたかを一つ思い出すだけで、AIが何を変えたと説明できるかも変わる。</strong> 今回、具体的に挙げられるのは、実際の使い方に合わせて通信量を測り、その結果を費用比較に使ったことだ。試作そのものをAI協働の新しさとする説明は、この例では成り立たない。</p>
+
+<h2 id="以前から何を確かめ何を残していたか">以前から、何を確かめ、何を残していたか</h2>
+
+<p>2013年の<a href="https://qiita.com/mechamogera/items/5b33c4fddc2c6758cd7c">EC2の名前解決についてのメモ</a>には、問い合わせる場所と名前の組み合わせで、どのアドレスが返るか、そもそも名前を解決できるかが表になっている。</p>
+
+<p>2025年12月の<a href="/MyOSUpdateLogs/chatgpt-conversation-2025-12-22-dlss-excerpts-public.html">VR描画の対話（公開Raw、発言1・25〜29）</a>では、本人はAIが挙げた設定が存在するのかを問い、別の実行環境でも現象が起きていると伝えた。最初に想定した発生条件を、観察に合わせて問い直している。この抜粋だけでは修正の成否は分からない。</p>
+
+<p>二つに共通して読めるのは、<strong>条件を変えたとき、結果がどこで分かれるかを見る</strong>ことだ。昔の短い表には、なぜ調べたのかも、途中でどんな仮説を捨てたのかも書かれていない。「当時から検証性を原則にしていた」とまでは言えない。</p>
+
+<p>もう一つ、2014年の二つの判断が面白い。</p>
+
+<ul>
+  <li><a href="https://qiita.com/mechamogera/items/d5acc0367f02da9a2f7c">リリース手順の統合</a>では、対処できそうでも仕組みが複雑になると考えて諦めた。どこで困ったか、どんな構成ならまとめられそうかは記事に残した。</li>
+  <li><a href="https://qiita.com/mechamogera/items/f3d5411e55afd4f74db6">メール受信環境の構築</a>では、自分で書いた手順を毎回参照しても設定を間違えるため、自動で構築できるようにした。翌年には別のサービスを使う方がよさそうだと追記した。</li>
+</ul>
+
+<p>一方では仕組みを作るのをやめ、もう一方では作った。両方を説明できる暗黙の判断基準があるとすれば、<strong>まとめた後、次に使う人が何に気をつけ続ける必要があるか</strong>かもしれない。当時の記事で本人がこの二件を結びつけたわけではない。ここは今回のAIによる仮説だ。</p>
+
+<h2 id="増えたのは次にその経験を使う相手かもしれない">増えたのは、次にその経験を使う相手かもしれない</h2>
+
+<p>2014年のメール受信の例には、すでに過去の自分が書き、次の自分が読み、間違いやすい箇所を仕組みに移す流れがある。2026年には、その先に別の受け手が登場する。</p>
+
+<p><a href="https://qiita.com/mechamogera/items/cf7e53e9e2adb3ae2a6f">チームに開発の知見を残す記事</a>で本人が次の担当者に残そうとしたのは、原因の見分け方、修正手順、直ったことの確かめ方だった。振り返りを依頼する段階と、共有ガイドに反映する段階も分けている。</p>
+
+<p><a href="https://qiita.com/mechamogera/items/fe05c0483ecab5135a19">別のAIへの引き継ぎ</a>では、前のAIが残した確認用の情報を、次のAIが読み出せるかを双方向で試した。<a href="/MyOSUpdateLogs/insight-2026-12-24-testing-reuse.html">再利用を調べたInsight</a>で区別したように、読み出しに成功しても、突然中断した仕事を正しく再開できるかは残る。</p>
+
+<p><a href="/MyOSUpdateLogs/insight-2026-12-25-ai-collaboration-modes.html">AI協働の五原則</a>のうち、永続性と検証性には、こうして過去の公開記事にも似た行動を見つけられる。可搬性については、受け手が替わった後の確認まで観測できた点が興味深い。一方、AIとのやり取りで目的が変わる相互性や、協働方法そのものを作り替える再帰性まで、昔の自動化だけから読み取るのは難しい。</p>
+
+<p>ここでいう増幅は、記録から見える利用先や確認範囲の広がりを指す。再利用の頻度や経験が役立つ年数は比較できていない。チームでの役割や経験の変化に加え、短い技術メモと対話ログでは、判断の途中が残る量も違う。</p>
+
+<h2 id="終われると分かったら続けた">終われると分かったら、続けた</h2>
+
+<p>冒頭と同じ選定で、<a href="https://qiita.com/mechamogera/items/57a0df5ff448dfb2d60e">実機試験を一つずつ案内してもらった本人</a>は、いつ終われるのか分からなくなった。必要な測定は済み、次は任意だと分かったところで、本人は追加の測定もすることにした。</p>
+
+<p>試行コストを最小にしたい、という仮説だけなら、ここで終了してもよかった。本人がその後の案内手順に加えたのは、試験の途中でも別の作業に移れる場合にそれを伝えることだった。負担が実際に減ったかは未確認だ。</p>
+
+<p><a href="/MyOSUpdateLogs/insight-2026-12-29-making-criteria-explicit.html">同じ結果になる手順の選び方</a>でも、本人は新しいスキルを公開するたびに、配布するかを改めて決められる方法を選んだ。配布では次の一つを含めるか、試験では次の一回を引き受けるか。<strong>手間を減らしたい場面でも、次に進むかを選び直せる余地は残したいのではないか。</strong> これが二つ目の暗黙知の候補だ。追加の測定に単に価値があった可能性もある。</p>
+
+<h2 id="暗黙知を見つけたのか新しい自己認識を作ったのか">暗黙知を見つけたのか、新しい自己認識を作ったのか</h2>
+
+<p><a href="/MyOSUpdateLogs/insight-2026-12-28-revisiting-ai-suggestions.html">五原則を見直した対話の考察</a>では、AIが出した「人間の主権」という案に本人が違和感を示し、対話を経て「相互性」という言葉を選んだ。最初の提案、本人の違和感、後から選んだ説明には、それぞれ別の出どころがある。</p>
+
+<p>今回も「選び直せる余地」という言葉で過去の二件を並べると、共通点が見える。ここから先には二つの可能性がある。</p>
+
+<ol>
+  <li><strong>以前から判断に効いていた基準を見つけた。</strong> この言葉を提案される前の別の場面でも、本人が少し手間をかけて選択の機会を残していれば、この読みを支持する。</li>
+  <li><strong>比較したことで、新しい見方が生まれた。</strong> 当時は個別の事情で決めていても、今この説明を読むことで、次回から選び直す機会を意識するかもしれない。</li>
+</ol>
+
+<p>両方が起きることもある。本人が今回の説明に納得するかはまだ記録されていない。将来この言葉を使って行動を変えたとしても、そのことだけで過去の動機までは証明できない。</p>
+
+<h3 id="根拠の範囲">根拠の範囲</h3>
+
+<p>比較調査に用いた非公開資料の内容は、プライバシー保護のため省略した。この記事では、読者が公開資料から確かめられる範囲に絞って考察した。</p>
+
+<p>たとえば、本人は<a href="https://qiita.com/mechamogera/items/c27fd56440d2ac4825a6">仕事の面白さの変化</a>を振り返り、思いがけない解き方に出会う過程を面白いと述べている。その関心がAI利用を機に生まれたかは、この記事だけでは決められない。</p>
+
+<h2 id="次の機会に何を見ればよいか">次の機会に何を見ればよいか</h2>
+
+<ul>
+  <li><strong>探索の広がり</strong>　次の技術選定で、相談前に試すつもりだったことと、実際に測ったことを比べる。案だけ増えた場合と、検証まで進んだ場合を分ける。</li>
+  <li><strong>選び直せる余地</strong>　次に手順を選ぶ場面で、本人が理由をどう説明するかを先に聞く。後から止めにくくても自動化を選んだ例があれば、何が優先されたかを確かめる。</li>
+  <li><strong>経験の再利用</strong>　次の担当者やAIが、過去の記録から見送り理由まで取り出せたかを見る。残したものが次の判断を変えたかも分けて確認する。</li>
+</ul>
+
+<p><strong>Updateは保留。</strong> 今回得たのは過去の行動を説明する候補だ。本人の自己認識が変わったこと、実際に選び方が変わったこと、その選び方が定着したことは、それぞれ別の観測を必要とする。</p>
+
+      </section>
+    </div>
+
+    <div id="footer_wrap" class="outer">
+      <footer class="inner">
+        <p class="copyright"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a> maintained by <a href="https://github.com/mechamogera">mechamogera</a></p>
+        <p>Published with <a href="https://pages.github.com">GitHub Pages</a></p>
+      </footer>
+    </div>
+
+    <script>
+      window.addEventListener('DOMContentLoaded', (event) => {
+        // ページ内の太字 (strongタグ) をすべて探す
+        const strongTags = document.querySelectorAll('strong');
+        strongTags.forEach(tag => {
+          // テキストが「You:」で始まっている場合に赤色にする
+          if (tag.innerText.trim() === 'You:') {
+            tag.style.color = '#ff4c4c'; // スレートテーマに合う少し明るめの赤
+
+            // 2. 「You:」が入っている親要素（段落 p）を探す
+            const parentP = tag.closest('p');
+            if (parentP) {
+              // --- デザインの設定 ---
+              parentP.style.backgroundColor = '#f9f9f9'; // 薄いグレーの背景
+              parentP.style.padding = '12px 15px';       // 内側に余白を作る
+              parentP.style.borderRadius = '8px';       // 角を丸くする
+              parentP.style.borderLeft = '5px solid #ff4c4c'; // 左端に赤いアクセント線
+              parentP.style.margin = '1.5em 0';         // 前後の間隔を調整
+              parentP.style.lineHeight = '1.6';         // 行間を少し広くして読みやすく
+              // --------------------
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

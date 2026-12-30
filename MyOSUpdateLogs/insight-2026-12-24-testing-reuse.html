@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <title>Insight：次に使えるかどうかを、どこまで確かめたか | MyOSUpdateLogs</title>
+    <meta charset='utf-8'>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,maximum-scale=2">
+    
+    <link rel="canonical" href="https://mechamogera.github.io/MyOSUpdateLogs/insight-2026-12-24-testing-reuse.html">
+    
+    <link rel="stylesheet" href="/MyOSUpdateLogs/assets/css/style.css?v=b9c20f2a5d8760c4">
+  </head>
+
+  <body>
+    <div id="header_wrap" class="outer">
+        <header class="inner">
+          <h1 id="project_title"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a></h1>
+          <h2 id="project_tagline"></h2>
+          <nav lang="ja"><a style="color: white; text-decoration: underline" href="/MyOSUpdateLogs/search.html">サイト内検索</a></nav>
+        </header>
+    </div>
+
+    <div id="main_content_wrap" class="outer">
+      <section id="main_content" class="inner">
+        <h1 id="次に使えるかどうかをどこまで確かめたか">次に使えるかどうかを、どこまで確かめたか</h1>
+
+<p>2026-12-24　<a href="/MyOSUpdateLogs/external-sources.html">外部公開資料の一覧</a> ／ <a href="/MyOSUpdateLogs/">トップ</a></p>
+
+<h2 id="次に作るときと上のカード">「次に作るとき」と「上のカード」</h2>
+
+<p><a href="/MyOSUpdateLogs/claude-conversation-2026-12-21-16-34-excerpts-public.html">ハンバーグの水分と、次回の計量表記</a>（Raw、発言5〜14）で、本人は英語の略記の意味を聞き、次に作るときは大さじ・小さじで表示できないかと頼んだ。Claudeは今のカードを直し、水も50mlに減らしたと答えた。本人が「いい感じ」と報告したのはその前、残った水分を飛ばしたときだ。50mlで作り直した結果としては数えられない。</p>
+
+<p>翌日作成の<a href="/MyOSUpdateLogs/claude-conversation-2026-12-22-16-25-excerpts-public.html">ポタージュの分量表記とステーキのカード</a>（Raw、発言3〜9）では、本人がコンソメの表記の重複を指摘し、Claudeは「固形コンソメ：1個」と書き直した。料理の感想は好評だった。前日の希望が引き継がれたかは、カード本体がなく、問題になった単位も違うため判断できない。</p>
+
+<h2 id="開発では次の担当に何が渡ったかを試した">開発では、次の担当に何が渡ったかを試した</h2>
+
+<ul>
+  <li><a href="https://qiita.com/mechamogera/items/ea851c29c5c83915ed10">IFCの技術選定</a>（Qiita、XML出力と再ビルドの検証）。属性を読む処理は必要な範囲に絞って自作した。一方、同梱するツールでは、公開したソースから再ビルドし、公式版と変換結果を比べた。後者では、次に作る人の出発点まで戻っている。</li>
+  <li><a href="https://qiita.com/mechamogera/items/446251a5afe450162b08">OSSライセンスレビュー</a>（Qiita、スキルの利用確認）。同じ再ビルド経験を手順に残した。詳しい回答が返っても、確認するとスキルは使われていなかった試行がある。プロジェクトの違いもあり、スキルによる改善幅は分からない。</li>
+  <li><a href="https://qiita.com/mechamogera/items/fe05c0483ecab5135a19">AI間の引き継ぎ</a>（Qiita、実環境試験）。前のAIが残した確認コードを次のAIが取得できるか、双方向で試した。記録を読めたことと、利用制限で突然止まった時点の作業を復元できることには差が残る。</li>
+</ul>
+
+<p>IFC対応から派生した経緯は一つの事例として扱う。各記事の公開日は作業日を示さない。</p>
+
+<h2 id="そもそも何を確かめたかったか">そもそも何を確かめたかったか</h2>
+
+<p><a href="/MyOSUpdateLogs/claude-conversation-2026-12-20-07-52-excerpts-public.html">「悟り」と言ったのは誰か、問いを捉え直すのは誰か</a>（Raw、発言11〜23、37〜42、59）で、本人は「悟り」という評価から、何への執着をどの程度手放したかに話を移した。さらにClaudeが人とAIの役割を分けると、本人は問い自体を一緒に捉え直すことも含めた。ここで本人が補ったのは、協働で扱いたい範囲だった。</p>
+
+<p>料理でも、確認したいことは毎回違う。<a href="/MyOSUpdateLogs/claude-conversation-2026-12-20-16-00-excerpts-public.html">野菜とセセリを揚げる順番</a>（Raw、発言3〜4）は普段の順番について理由を聞いたところまで。<a href="/MyOSUpdateLogs/claude-conversation-2026-12-19-16-29-excerpts-public.html">スペアリブの下茹でと仕上がり</a>（Raw、発言5〜6、11〜12）には柔らかさの感想があり、下茹でに理由を求めたのはClaudeだ。<a href="/MyOSUpdateLogs/gemini-conversation-2026-12-24-15-48-54-excerpts-public.html">鍋の具材を入れる順番と炒め物の感想</a>（Raw、発言13〜20）では本人が炒め物を作ったと報告した。どれも、次回への引き継ぎを目的にしていたとは読めない。</p>
+
+<h2 id="仮説と次の観測">仮説と次の観測</h2>
+
+<p><a href="/MyOSUpdateLogs/insight-2026-12-19-what-the-reply-used.html">前回の考察</a>では、返答が直前の情報をどう使ったかを追った。今回は、別の機会に同じ情報を使えるかが残った。<a href="/MyOSUpdateLogs/insight-2026-12-13-from-investigation-to-reuse.html">調査経験の再利用</a>で扱った手順化の先に、受け手が実際に何を取り出せたかという確認がある。</p>
+
+<p>編集上の仮説として、次回に残したいものを一つ具体的に指定できると、引き継ぎの成否に気づきやすいのかもしれない。次に同じカードを使う機会があれば、再度頼む前の単位を見る。ただし標準表示でも同じ結果になり得る。表示が希望どおりでも、過去の依頼が効いたとは断定できない。</p>
+
+<p><strong>Update状況</strong>　開発での手順作成と試験は実施済み。この仮説を検証して日常の運用に採用した記録はない。</p>
+
+      </section>
+    </div>
+
+    <div id="footer_wrap" class="outer">
+      <footer class="inner">
+        <p class="copyright"><a href="/MyOSUpdateLogs/">MyOSUpdateLogs</a> maintained by <a href="https://github.com/mechamogera">mechamogera</a></p>
+        <p>Published with <a href="https://pages.github.com">GitHub Pages</a></p>
+      </footer>
+    </div>
+
+    <script>
+      window.addEventListener('DOMContentLoaded', (event) => {
+        // ページ内の太字 (strongタグ) をすべて探す
+        const strongTags = document.querySelectorAll('strong');
+        strongTags.forEach(tag => {
+          // テキストが「You:」で始まっている場合に赤色にする
+          if (tag.innerText.trim() === 'You:') {
+            tag.style.color = '#ff4c4c'; // スレートテーマに合う少し明るめの赤
+
+            // 2. 「You:」が入っている親要素（段落 p）を探す
+            const parentP = tag.closest('p');
+            if (parentP) {
+              // --- デザインの設定 ---
+              parentP.style.backgroundColor = '#f9f9f9'; // 薄いグレーの背景
+              parentP.style.padding = '12px 15px';       // 内側に余白を作る
+              parentP.style.borderRadius = '8px';       // 角を丸くする
+              parentP.style.borderLeft = '5px solid #ff4c4c'; // 左端に赤いアクセント線
+              parentP.style.margin = '1.5em 0';         // 前後の間隔を調整
+              parentP.style.lineHeight = '1.6';         // 行間を少し広くして読みやすく
+              // --------------------
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
